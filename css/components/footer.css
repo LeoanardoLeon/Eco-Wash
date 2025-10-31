@@ -1,0 +1,29 @@
+/* Estilos específicos para el footer */
+.social-icon {
+    transition: transform 0.3s ease;
+}
+
+.social-icon:hover {
+    transform: scale(1.1);
+}
+
+footer {
+    background: linear-gradient(180deg, rgba(13,148,136,0.06), transparent);
+    color: var(--eco-text);
+}
+
+footer a {
+    color: var(--eco-dark);
+}
+
+/* Responsive para footer */
+@media (max-width: 768px) {
+    footer .grid {
+        grid-template-columns: 1fr;
+        gap: 2rem;
+    }
+    
+    .footer-logo {
+        text-align: center;
+    }
+}

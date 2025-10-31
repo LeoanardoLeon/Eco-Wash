@@ -1,0 +1,19 @@
+/* Estilos específicos para el header */
+.nav-gradient {
+    /* Gradiente del navbar: oscuro -> primario */
+    background: linear-gradient(90deg, var(--eco-dark) 0%, var(--eco-primary) 60%);
+    color: var(--eco-white);
+}
+
+/* Responsive para navegación */
+@media (max-width: 768px) {
+    .nav-gradient ul {
+        flex-direction: column;
+        gap: 10px;
+    }
+    
+    .nav-gradient {
+        border-radius: 20px;
+        padding: 20px 0;
+    }
+}

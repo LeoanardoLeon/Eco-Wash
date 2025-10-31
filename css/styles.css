@@ -1,0 +1,122 @@
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Montserrat:wght@400;700;900&display=swap');
+
+:root {
+    /* Nueva paleta eco-friendly */
+    --eco-primary: #0D9488;      /* Verde agua principal */
+    --eco-secondary: #2DD4BF;    /* Verde más claro */
+    --eco-light: #CCFBF1;        /* Verde muy claro */
+    --eco-cream: #FEFCE8;        /* Beige/Crema */
+    --eco-blue: #7DD3FC;         /* Celeste */
+    --eco-dark: #0F766E;         /* Verde oscuro para contraste */
+    --eco-white: #FFFFFF;
+    --eco-gray: #F8FAFC;
+    --eco-text: #1E293B;         /* Texto oscuro */
+}
+body {
+    font-family: 'Montserrat', sans-serif;
+    /* Fondo principal: crema eco-friendly */
+    background-color: var(--eco-cream);
+    color: var(--eco-text);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+.bebas {
+    font-family: 'Bebas Neue', cursive;
+}
+
+.hero-bg {
+    background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800"><rect fill="%23000" width="1200" height="800"/></svg>');
+    background-size: cover;
+    background-position: center;
+}
+
+.nav-gradient {
+    background: linear-gradient(90deg, var(--eco-dark) 0%, var(--eco-primary) 60%);
+}
+
+.whatsapp-float {
+    position: fixed;
+    bottom: 8px;
+    left: 8px;
+    background: var(--eco-secondary);
+    color: var(--eco-white);
+    border-radius: 50%;
+    padding: 16px;
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+    transition: all 0.3s ease;
+    z-index: 50;
+}
+
+.whatsapp-float:hover {
+    background: var(--eco-dark);
+    transform: scale(1.05);
+}
+
+/* Botón CTA global */
+.cta-button {
+    background: var(--eco-primary);
+    color: var(--eco-white);
+    border: none;
+    padding: 0.75rem 1.25rem;
+    border-radius: 9999px;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    transition: transform 0.18s ease, box-shadow 0.18s ease, background 0.18s ease;
+}
+
+.cta-button:hover {
+    background: var(--eco-dark);
+    transform: translateY(-3px);
+    box-shadow: 0 12px 24px rgba(15,118,110,0.12);
+}
+
+.cta-button:focus {
+    outline: 3px solid rgba(45,212,191,0.25);
+    outline-offset: 3px;
+}
+
+/* Modal styles */
+.modal.hidden { display: none; }
+.modal { display: flex; }
+.modal-backdrop { background: rgba(0,0,0,0.36); }
+.modal-panel {
+    /* Degrade suave usando colores de la paleta */
+    background: linear-gradient(135deg, rgba(254,252,232,0.96), rgba(204,251,241,0.92));
+    border: 1px solid rgba(15,118,110,0.06);
+    box-shadow: 0 20px 50px rgba(15,118,110,0.08);
+    color: var(--eco-text);
+}
+.modal-panel input,
+.modal-panel select,
+.modal-panel textarea {
+    background: white;
+    border: 1px solid rgba(15,118,110,0.12);
+}
+.modal-panel .modal-close { background: transparent; border: none; cursor: pointer; }
+.modal-panel .btn-cancel { background: transparent; color: var(--eco-dark); padding: 0.5rem 1rem; border-radius: 8px; }
+.modal-panel .btn-cancel:hover { background: rgba(15,118,110,0.04); }
+.modal-panel .error { box-shadow: 0 0 0 3px rgba(239,68,68,0.08); border-color: #ef4444; }
+.modal-panel #booking-feedback.success { background: rgba(16,185,129,0.12); color: #065f46; }
+.modal-panel #booking-feedback.error { background: rgba(239,68,68,0.08); color: #7f1d1d; }
+
+.comparison-gallery {
+    perspective: 1000px;
+}
+
+.comparison-container {
+    transform-style: preserve-3d;
+    transition: transform 0.3s ease;
+}
+
+.comparison-container:hover {
+    transform: translateY(-5px) rotateX(2deg);
+}
+
+/* Mejoras de rendimiento para imágenes */
+.image-before, .image-after {
+    backface-visibility: hidden;
+    transform: translateZ(0);
+}

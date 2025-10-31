@@ -1,0 +1,139 @@
+<section class="py-20 px-4">
+    <div class="max-w-7xl mx-auto">
+        <div class="flex items-center justify-center mb-16">
+            <div class="h-0.5 bg-green-900 flex-1 max-w-xs"></div>
+            <h2 class="text-4xl md:text-5xl font-black mx-8">TIPOS DE SERVICIOS </h2>
+            <div class="h-0.5 bg-green-900 flex-1 max-w-xs"></div>
+        </div>
+
+        <div class="grid md:grid-cols-3 gap-12 mb-16">
+            <!-- Gold -->
+            <div>
+                <h3 class="text-6xl text-green-900 font-black mb-2">01</h3>
+                <h4 class="text-3xl text-green-900 font-black mb-6">ECO AIR</h4>
+                <ul class="space-y-3 text-lg">
+                    <p><strong>Respirá limpio.</strong><br>
+                        Limpieza interior con aromaterapia natural y paños biodegradables que renuevan el ambiente.</p>
+                </ul>
+            </div>
+
+            <!-- Premium -->
+            <div>
+                <h3 class="text-6xl text-green-900 font-black mb-2">02</h3>
+                <h4 class="text-3xl text-green-900 font-black mb-6">PURE CLEAN</h4>
+                <ul class="space-y-3 text-lg">
+                    <p><strong>Tecnología que cuida.</strong><br>
+                        Lavado rápido con agua reciclada o en seco con microfibra, sin químicos ni residuos.</p>
+                    </ul>
+            </div>
+
+            <!-- Detallada -->
+            <div>
+                <h3 class="text-6xl text-green-900 font-black mb-2">03</h3>
+                <h4 class="text-3xl text-green-900 font-black mb-6">GREEN SHINE</h4>
+                <ul class="space-y-3 text-lg">
+                    <p><strong>Brillo natural.</strong><br>
+                        Cera vegetal biodegradable que protege la pintura y realza el color del vehículo.</p>
+                    </ul>
+            </div>
+        </div>
+        <div class="flex justify-center mb-16">
+            <div class="max-w-md">
+                <h3 class="text-6xl text-green-900 font-black mb-2">04</h3>
+                <h4 class="text-3xl text-green-900 font-black mb-6">ECO DELUXE</h4>
+                <ul class="space-y-3 text-lg">
+                    <p><strong>Limpieza completa con conciencia.</strong><br>
+                        Incluye aspirado, lavado y encerado ecológico, con vapor, cera
+                        vegetal y aromaterapia natural.
+                        El resultado: un brillo impecable, un ambiente fresco y cero.</p>
+                </ul>
+            </div>
+        </div>
+
+        <div class="text-center">
+            <button class="cta-button font-bold py-4 px-12 rounded-full text-lg transition inline-flex items-center gap-2">
+                <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                    <circle cx="12" cy="12" r="10"></circle>
+                </svg>
+                AGENDAR UN LAVADO!
+            </button>
+        </div>
+    </div>
+</section>
+
+<!-- Lista de precios -->
+<section class="py-20 px-4 relative">
+    <div class="max-w-7xl mx-auto">
+        <div class="flex items-center justify-center mb-16">
+            <div class="h-0.5 bg-green-900 flex-1 max-w-xs"></div>
+            <h2 class="text-4xl md:text-5xl font-black mx-8">LISTA DE PRECIOS</h2>
+            <div class="h-0.5 bg-green-900 flex-1 max-w-xs"></div>
+        </div>
+
+        <div class="flex justify-center">
+            <img src="assets/imagenes/lista-precio.png" alt="Lista de precios - Status Car" class="max-w-full w-full sm:w-3/4 md:w-1/2 rounded-lg shadow-lg" loading="lazy">
+        </div>
+    </div>
+</section>
+<!-- Modal de agendamiento -->
+<div id="booking-modal" class="modal hidden fixed inset-0 z-50 flex items-center justify-center p-4">
+    <div class="modal-backdrop absolute inset-0" data-close="true"></div>
+    <div class="modal-panel relative w-full max-w-2xl rounded-lg overflow-auto" role="dialog" aria-modal="true" aria-labelledby="booking-title">
+        <button class="modal-close absolute top-4 right-4 text-2xl font-bold" aria-label="Cerrar ventana">×</button>
+        <div class="p-6">
+            <h3 id="booking-title" class="text-2xl font-bold mb-4">Agendar un lavado</h3>
+            <form id="booking-form">
+                <fieldset class="mb-4">
+                    <legend class="font-semibold mb-2">1. Información básica</legend>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                        <label class="flex flex-col"><span>Nombre completo *</span><input name="name" required class="mt-1 p-2 rounded border" /></label>
+                        <label class="flex flex-col"><span>Teléfono *</span><input name="phone" required class="mt-1 p-2 rounded border" /></label>
+                        <label class="flex flex-col"><span>Email</span><input name="email" type="email" class="mt-1 p-2 rounded border" /></label>
+                        <label class="flex flex-col"><span>Dirección (domicilio)</span><input name="address" class="mt-1 p-2 rounded border" /></label>
+                    </div>
+                </fieldset>
+
+                <fieldset class="mb-4">
+                    <legend class="font-semibold mb-2">2. Información del vehículo</legend>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                        <label class="flex flex-col"><span>Marca</span><input name="brand" class="mt-1 p-2 rounded border" /></label>
+                        <label class="flex flex-col"><span>Modelo</span><input name="model" class="mt-1 p-2 rounded border" /></label>
+                        <label class="flex flex-col"><span>Año</span><input name="year" type="number" min="1900" max="2099" class="mt-1 p-2 rounded border" /></label>
+                        <label class="flex flex-col"><span>Color</span><input name="color" class="mt-1 p-2 rounded border" /></label>
+                        <label class="flex flex-col sm:col-span-2"><span>Tipo de vehículo</span>
+                            <select name="type" class="mt-1 p-2 rounded border">
+                                <option value="sedan">Sedán</option>
+                                <option value="suv">SUV</option>
+                                <option value="truck">Camioneta</option>
+                                <option value="other">Otro</option>
+                            </select>
+                        </label>
+                    </div>
+                </fieldset>
+
+                <fieldset class="mb-4">
+                    <legend class="font-semibold mb-2">3. Servicio solicitado</legend>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                        <label class="flex flex-col"><span>Tipo de lavado</span>
+                            <select name="serviceType" class="mt-1 p-2 rounded border">
+                                <option value="gold">Gold / ECO AIR</option>
+                                <option value="premium">Premium / PURE CLEAN</option>
+                                <option value="detallada">Detallada / GREEN SHINE</option>
+                                <option value="motor">Lavado de motor</option>
+                            </select>
+                        </label>
+                        <label class="flex flex-col"><span>Fecha preferida</span><input name="date" type="date" class="mt-1 p-2 rounded border" /></label>
+                        <label class="flex flex-col"><span>Hora preferida</span><input name="time" type="time" class="mt-1 p-2 rounded border" /></label>
+                        <label class="flex flex-col sm:col-span-2"><span>Servicios adicionales</span><input name="extras" placeholder="Pulido, acristalamiento, etc." class="mt-1 p-2 rounded border" /></label>
+                    </div>
+                </fieldset>
+
+                <div class="flex items-center gap-3 mt-4">
+                    <button type="submit" class="cta-button">Enviar solicitud</button>
+                    <button type="button" class="modal-close btn-cancel">Cancelar</button>
+                </div>
+            </form>
+            <div id="booking-feedback" class="mt-4 hidden p-3 rounded"></div>
+        </div>
+    </div>
+</div>

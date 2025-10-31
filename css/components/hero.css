@@ -1,0 +1,28 @@
+/* Estilos específicos para la sección hero */
+.hero-bg {
+    /* Fondo hero: usar crema con ligera opacidad sobre una base clara */
+    background: linear-gradient(rgba(254,252,232,0.6), rgba(254,252,232,0.6)), url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800"><rect fill="%23FEFCE8" width="1200" height="800"/></svg>');
+    background-size: cover;
+    background-position: center;
+}
+
+.cta-button {
+    transition: all 0.2s ease;
+}
+
+.cta-button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 20px rgba(13,148,136,0.18);
+}
+
+/* Responsive para hero */
+@media (max-width: 768px) {
+    .hero-bg h2 {
+        font-size: 3rem;
+    }
+    
+    .hero-bg .grid {
+        grid-template-columns: 1fr;
+        gap: 2rem;
+    }
+}

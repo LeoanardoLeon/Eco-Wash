@@ -1,0 +1,16 @@
+/* Estilos responsive generales */
+@media (max-width: 768px) {
+    .container-padding {
+        padding-left: 1rem;
+        padding-right: 1rem;
+    }
+    
+    .text-responsive {
+        font-size: 1.5rem;
+    }
+    
+    .button-responsive {
+        width: 100%;
+        justify-content: center;
+    }
+}
